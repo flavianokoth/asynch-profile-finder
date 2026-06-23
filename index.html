@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Profile Finder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <main class="container mx-auto px-6 py-12">
+        <div class="text-center mb-12">
+            <h1 class="text-5xl font-bold text-gray-800 mb-4">Random User Finder</h1>
+            <button id="getUserBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-lg">
+                Get User
+            </button>
+        </div>
+
+        <!-- Status Text -->
+        <div id="statusText" class="text-center mb-8 text-lg text-gray-600"></div>
+
+        <!-- User Card -->
+        <div id="userCard" class="max-w-md mx-auto bg-white rounded-lg shadow-xl overflow-hidden hidden">
+            <img id="userImage" src="" alt="User" class="w-full h-64 object-cover bg-gray-200">
+            
+            <div class="p-6 space-y-4">
+                <div>
+                    <h2 id="userName" class="text-2xl font-bold text-gray-800">-</h2>
+                    <p class="text-gray-600 text-sm">User Information</p>
+                </div>
+
+                <div class="space-y-3 border-t pt-4">
+                    <div class="flex items-center">
+                        <span class="font-semibold text-gray-700 w-24">Email:</span>
+                        <span id="userEmail" class="text-gray-600 break-all">-</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="font-semibold text-gray-700 w-24">Phone:</span>
+                        <span id="userPhone" class="text-gray-600">-</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="font-semibold text-gray-700 w-24">Country:</span>
+                        <span id="userCountry" class="text-gray-600">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
